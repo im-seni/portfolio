@@ -363,7 +363,7 @@ function setupSnav(){if(spy){removeEventListener('scroll',spy);spy=null}const nv
  const set=id=>{if(id===cur)return;cur=id;bs.forEach(b=>b.setAttribute('aria-current',b.dataset.t===id));const ab=bs.find(b=>b.dataset.t===id);if(ab&&nv.scrollWidth>nv.clientWidth)nv.scrollTo({left:ab.offsetLeft-16,behavior:'smooth'})};
  const calc=()=>{tick=false;let id=bs[0].dataset.t;for(const b of bs){const t=document.getElementById(b.dataset.t);if(t&&t.getBoundingClientRect().top<=170)id=b.dataset.t}if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)id=bs[bs.length-1].dataset.t;set(id)};
  spy=()=>{if(!tick){tick=true;requestAnimationFrame(calc)}};addEventListener('scroll',spy,{passive:true});calc()}
-const SECS={palette:[["s-mission","Mission"],["s-positioning","Positioning"],["s-research","User Research"],["s-apps","App Services"],["s-loop","Palette Loop"]],kakao:[["k-mission","Mission"],["k-research","Research"],["k-pain","Pain"],["k-llm","LLM Role"],["k-service","Service"],["k-outcome","Outcome"]],shinhan:[["sh-mission","Mission"],["sh-research","Research"],["sh-findings","Findings"],["sh-strategy","Strategy"],["sh-features","Features"],["sh-context","Context"]],repier:[["r-challenge","Challenge"],["r-service","Service"],["r-ut","User Test"],["r-iter","Iteration"]]};
+const SECS={palette:[["s-mission","Mission"],["s-positioning","Positioning"],["s-research","User Research"],["s-apps","App Services"],["s-loop","Palette Loop"]],kakao:[["k-mission","Mission"],["k-research","Research"],["k-pain","Pain"],["k-llm","LLM Role"],["k-service","Service"],["k-outcome","Outcome"]],shinhan:[["sh-mission","Mission"],["sh-research","Research"],["sh-findings","Findings"],["sh-strategy","Strategy"],["sh-features","Features"],["sh-context","Context"]],repier:[["r-challenge","Challenge"],["r-service","Service"],["r-ut","User Test"],["r-iter","Revision"]]};
 function shTab(i){document.querySelectorAll('.shtabs button').forEach((b,j)=>{b.classList.toggle('on',i===j);b.setAttribute('aria-selected',i===j)});document.querySelectorAll('.shpane').forEach((d,j)=>d.hidden=i!==j)}
 const STORY={palette:`
 <section id="s-mission"><p class="lbl">01 / MISSION</p>
@@ -573,7 +573,7 @@ const STORY={palette:`
 <p class="note vocnote">인터뷰 응답을 한국어로 옮긴 요약입니다.</p>
 <div class="hl"><small>UT 결론</small>쉽고 효율적인 사용성은 확인했지만,<br>보상 안내와 재방문 동기를 보완해야 첫 방문 이후의 참여로 이어질 수 있었습니다.</div></section>
 
-<section id="r-iter"><p class="lbl">04 / FEEDBACK → ITERATION</p><h2>피드백을 세 가지 문제로 나누고,<br>화면 개선과 재방문 전략을 각각 보완했습니다.</h2>
+<section id="r-iter"><p class="lbl">04 / REVISION</p><h2>피드백을 세 가지 문제로 나누고,<br>화면 개선과 재방문 전략을 각각 보완했습니다.</h2>
 <table class="ctab"><thead><tr><th style="width:38%">발견한 문제</th><th>개선 내용</th></tr></thead><tbody>
 <tr><td>단조로운 화면으로 축제 분위기가 약함</td><td><b>화면 반영</b> · 이벤트 탭에 캐릭터와 생동감 있는 색상, 야외 영화관 포스터 추가</td></tr>
 <tr><td>스탬프 적립 방법과 보상 규칙을 이해하기 어려움</td><td><b>화면 반영</b> · 첫 이용 온보딩과 단계별 스탬프 가이드 추가</td></tr>
