@@ -363,7 +363,7 @@ function setupSnav(){if(spy){removeEventListener('scroll',spy);spy=null}const nv
  const set=id=>{if(id===cur)return;cur=id;bs.forEach(b=>b.setAttribute('aria-current',b.dataset.t===id));const ab=bs.find(b=>b.dataset.t===id);if(ab&&nv.scrollWidth>nv.clientWidth)nv.scrollTo({left:ab.offsetLeft-16,behavior:'smooth'})};
  const calc=()=>{tick=false;let id=bs[0].dataset.t;for(const b of bs){const t=document.getElementById(b.dataset.t);if(t&&t.getBoundingClientRect().top<=170)id=b.dataset.t}if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)id=bs[bs.length-1].dataset.t;set(id)};
  spy=()=>{if(!tick){tick=true;requestAnimationFrame(calc)}};addEventListener('scroll',spy,{passive:true});calc()}
-const SECS={palette:[["s-mission","Mission"],["s-positioning","Positioning"],["s-research","User Research"],["s-apps","App Services"],["s-loop","Palette Loop"]],kakao:[["k-mission","Mission"],["k-research","Research"],["k-pain","Pain"],["k-llm","LLM Role"],["k-service","Service"],["k-outcome","Outcome"]],shinhan:[["sh-mission","Mission"],["sh-research","Research"],["sh-findings","Findings"],["sh-strategy","Strategy"],["sh-features","Features"],["sh-context","Context"]],repier:[["r-challenge","Challenge"],["r-service","Service"],["r-ut","User Test"],["r-iter","Iteration"],["r-ops","Retention"]]};
+const SECS={palette:[["s-mission","Mission"],["s-positioning","Positioning"],["s-research","User Research"],["s-apps","App Services"],["s-loop","Palette Loop"]],kakao:[["k-mission","Mission"],["k-research","Research"],["k-pain","Pain"],["k-llm","LLM Role"],["k-service","Service"],["k-outcome","Outcome"]],shinhan:[["sh-mission","Mission"],["sh-research","Research"],["sh-findings","Findings"],["sh-strategy","Strategy"],["sh-features","Features"],["sh-context","Context"]],repier:[["r-challenge","Challenge"],["r-service","Service"],["r-ut","User Test"],["r-iter","Iteration"]]};
 function shTab(i){document.querySelectorAll('.shtabs button').forEach((b,j)=>{b.classList.toggle('on',i===j);b.setAttribute('aria-selected',i===j)});document.querySelectorAll('.shpane').forEach((d,j)=>d.hidden=i!==j)}
 const STORY={palette:`
 <section id="s-mission"><p class="lbl">01 / MISSION</p>
@@ -548,11 +548,10 @@ const STORY={palette:`
 <tr><td><b>대기 관리·경로 추천</b></td><td>등록한 대기 현황을 실시간으로 확인하고, 예상 대기가 5분을 넘으면 주변 탐색 경로 추천</td></tr>
 <tr><td><b>QR 스탬프</b></td><td>구매 후 점포 QR을 스캔해 스탬프를 적립하고 현장 소비를 보상 참여로 연결</td></tr>
 <tr><td><b>쿠폰·리뷰 보상</b></td><td>신규 가입, 스탬프 달성, 리뷰 작성 등 참여 행동에 쿠폰 제공</td></tr>
-</tbody></table>
-<figure class="fig-img"><img src="slides/rp_app.webp" alt="대기 관리, 추천 경로, 스탬프 화면으로 구성된 Re:pier 웹앱" loading="lazy"></figure></div>
+</tbody></table></div>
 </div></section>
 
-<section id="r-ut"><p class="lbl">03 / USER TEST</p><h2>이용 편의성은 높았지만,<br>참여 방법과 반복 이용 동기는 보완이 필요했습니다.</h2>
+<section id="r-ut"><p class="lbl">03 / USER TEST</p><h2>UT 결과, 사용 편의성은 높았으나<br>서비스 이해와 반복 이용 동기 마련의 측면에서 보완이 필요했습니다.</h2>
 <p class="lead">Re:pier가 실제로 쓸 만한 해결책인지 확인하기 위해, 앱 사용성과 참여 의향을 함께 측정했습니다.</p>
 <div class="utmeta"><div><dt>참여자</dt><dd>20대 대학생 5명</dd></div><div><dt>일시</dt><dd>2026.05.06</dd></div><div><dt>방식</dt><dd>대면 테스트</dd></div><div><dt>도구</dt><dd>수정 SUS 10문항 + 심층 인터뷰</dd></div></div>
 <div class="sus">
@@ -564,7 +563,7 @@ const STORY={palette:`
 <li class="low"><span class="bl">보상 참여 동기</span><span class="bt"><i style="width:80%"></i></span><b>4.0</b></li>
 </ul><p class="note">가장 낮은 항목은 보상 참여 동기였습니다.</p></div>
 </div>
-<h3 class="subh">심층 인터뷰에서는 점수에 드러나지 않은 이유를 확인했습니다.</h3>
+<h3 class="subh">심층 인터뷰를 통해 보완 영역을 구체화했습니다.</h3>
 <div class="voc">
 <div><small>전반적 경험</small><p>“쉽고 단순해서 쓰기 편해요”</p></div>
 <div><small>참여 의향</small><p>“스탬프를 어떻게 받는지 모르겠어요”</p></div>
@@ -575,22 +574,12 @@ const STORY={palette:`
 <div class="hl"><small>UT 결론</small>쉽고 효율적인 사용성은 확인했지만,<br>보상 안내와 재방문 동기를 보완해야 첫 방문 이후의 참여로 이어질 수 있었습니다.</div></section>
 
 <section id="r-iter"><p class="lbl">04 / FEEDBACK → ITERATION</p><h2>피드백을 세 가지 문제로 나누고,<br>화면 개선과 재방문 전략을 각각 보완했습니다.</h2>
-<div class="iter"><small>프로토타입 반영</small><h3>① 축제의 매력이 화면에서도 느껴지도록</h3>
-<div class="g2"><div class="card"><small>개선 전</small><p>단조로운 색상과 부족한 이미지로 시장의 활기와 콘텐츠 매력이 충분히 드러나지 않았습니다.</p></div><div class="card"><small>개선 후</small><p>이벤트 탭 상단에 캐릭터와 생동감 있는 색을 적용하고, 야외 영화관에 영화 포스터를 추가했습니다.</p></div></div>
-<figure class="fig-img"><img src="slides/rp_ref1.webp" alt="캐릭터와 영화 포스터를 추가한 이벤트 탭 개선 화면" loading="lazy"></figure></div>
-<div class="iter"><small>프로토타입 반영</small><h3>② 보상 참여 방법을 단계별로 이해할 수 있도록</h3>
-<div class="g2"><div class="card"><small>개선 전</small><p>스탬프와 쿠폰 규칙이 짧게 설명돼 처음 접한 사용자가 참여 방법을 이해하기 어려웠습니다.</p></div><div class="card"><small>개선 후</small><p>첫 이용자를 위한 탭별 온보딩과 스탬프 가이드를 추가해 적립 방법, 쿠폰 해제 조건, 보상 확인 절차를 안내했습니다.</p></div></div>
-<figure class="fig-img"><img src="slides/rp_ref2.webp" alt="온보딩 가이드와 스탬프 가이드를 추가한 개선 화면" loading="lazy"></figure></div>
-<div class="iter"><small class="alt">운영 전략 제안</small><h3>③ 보상 이후에도 다시 방문할 이유를 만들도록</h3>
-<div class="g2"><div class="card"><small>개선 전</small><p>기본 요트 투어 50% 할인 쿠폰과 스탬프만으로 반복 참여를 유도하기에는 동기가 부족했습니다.</p></div><div class="card"><small>보완 방향</small><p>계절별 야시장 테마와 매달 바뀌는 로컬 브랜드 팝업을 제안해, 같은 장소에서도 새로운 경험을 기대할 수 있도록 했습니다.</p></div></div></div>
+<table class="ctab"><thead><tr><th style="width:38%">발견한 문제</th><th>개선 내용</th></tr></thead><tbody>
+<tr><td>단조로운 화면으로 축제 분위기가 약함</td><td><b>화면 반영</b> · 이벤트 탭에 캐릭터와 생동감 있는 색상, 야외 영화관 포스터 추가</td></tr>
+<tr><td>스탬프 적립 방법과 보상 규칙을 이해하기 어려움</td><td><b>화면 반영</b> · 첫 이용 온보딩과 단계별 스탬프 가이드 추가</td></tr>
+<tr><td>스탬프·할인만으로는 반복 참여 동기가 부족함</td><td><b>전략 제안</b> · 계절별 야시장 테마와 월별 로컬 브랜드 팝업으로 새로운 방문 이유 마련</td></tr>
+</tbody></table>
 </section>
-
-<section id="r-ops"><p class="lbl">05 / RETENTION &amp; OPERATION</p><h2>다시 찾을 이유와,<br>지속 운영할 구조를 함께 제안했습니다.</h2>
-<div class="g2">
-<div class="card"><h3>계절마다 달라지는 경험</h3><p>할로윈 야시장, 크리스마스 캐럴과 야외 영화, 봄 버스킹 등 계절형 콘텐츠와 월별 로컬 브랜드 팝업을 제안했습니다.</p></div>
-<div class="card"><h3>지역 주체로 이어지는 운영</h3><p>초기 공공 지원으로 운영 가능성을 확인하고, 이후 상인·브랜드 참여를 기반으로 지속 운영하는 단계적 사업 모델을 제안했습니다.</p></div>
-</div>
-<p class="note">이벤트 개최, 사업 모델 전환 및 매출 효과는 실행 성과가 아닌 기획 제안입니다.</p></section>
 `};
 function renderP(i){const p=P[i];const $=id=>document.getElementById(id);
  $('dC').textContent=p.co;$('dT').innerHTML=p.tb||esc(p.t);$('dO').textContent=p.one;$('dI').src=p.img;$('dI').alt=p.t+' 표지';
