@@ -256,6 +256,11 @@ body{word-break:keep-all;overflow-wrap:break-word}
 .iter{border-top:1px solid var(--line);padding-top:28px;margin-top:28px}.iter>small{display:inline-block;background:#eaf2fd;color:#1d3ff0;padding:4px 14px;border-radius:999px;font-size:13.5px;font-weight:700;margin-bottom:12px}.iter>small.alt{background:var(--soft);color:var(--blk)}.iter>h3{font-size:20px;font-weight:700;color:var(--blk);margin:0 0 16px}.iter .fig-img{margin:16px 0 0}.iter .card small{color:var(--mute);font-size:13px}
 #r-service .step .ctab{margin:0}
 @media(max-width:760px){.sus{grid-template-columns:1fr}.voc{grid-template-columns:1fr 1fr}}
+.mbar{display:flex;align-items:stretch;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--soft)}.mbar span{display:flex;align-items:center;background:#0a1a6e;color:#fff;font-weight:700;font-size:16px;padding:0 26px}.mbar p{margin:0;padding:22px 28px;font-size:19px;font-weight:600;color:var(--blk)}.mbar b{color:var(--acc)}
+.appr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:28px;align-items:start}.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}.steps li{display:flex;align-items:center;gap:16px;border:1px solid var(--line);border-radius:12px;padding:12px 18px 12px 12px}.steps li b{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:8px;background:#0a1a6e;color:#fff;font-size:16px}.steps li p{margin:0;font-size:15.5px;line-height:1.6;color:var(--blk)}.steps li.grp{border:0;padding:12px 0 0;font-size:13.5px;font-weight:700;color:var(--acc)}.steps li.grp:first-child{padding-top:0}
+.mshots{margin:0;position:sticky;top:150px}.mshots div{display:grid;grid-template-columns:608fr 550fr;gap:10px}.mshots img{display:block;width:100%;height:auto;border-radius:10px}.mshots figcaption{text-align:center;font-size:13.5px;color:var(--mute);margin-top:10px}
+.mflow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:28px;padding:18px 22px;background:#eaf2fd;border-radius:14px}.mflow span{font-weight:700;color:#0a1a6e;font-size:15.5px}.mflow span+span::before{content:"→";margin-right:10px;color:#2f5cff}
+@media(max-width:860px){.appr{grid-template-columns:1fr}.mshots{position:static}.mbar{flex-direction:column}.mbar span{padding:10px 20px}}
 .ctab{width:100%;border-collapse:collapse;margin:0 0 20px;font-size:15px}.ctab th{background:var(--soft);text-align:left;padding:14px 16px;color:var(--blk)}.ctab td{padding:16px;border-bottom:1px solid var(--line);color:var(--blk)}
 .statement{background:var(--deep);color:#fff;border-radius:16px;padding:26px 28px;margin-top:20px;font-size:17px;line-height:1.75}.statement small{display:block;color:#a9c4ff;font-weight:700;font-size:13px;margin-bottom:8px}.statement b{color:#eaf2fd}
 .prop{background:var(--soft);border-radius:18px;padding:28px;margin-top:16px}.prop h3{font-size:20px;line-height:1.55;font-weight:800;color:var(--blk);margin:0 0 10px}.prop .lead{margin-bottom:20px}
@@ -318,7 +323,7 @@ const P=[
   role:null,
   how:["연안부두·제물포 일대 현장 조사","인천종합어시장을 활용한 야시장 프로그램 기획","지도 기반으로 포장마차, 푸드트럭, 어시장 식당을 찾는 웹앱 기획·개발","사용성 테스트(UT)로 웹앱 검증"],
   out:null},
- {id:"myrealtrip",img:"slides/myrealtrip.webp",co:"[25-2] 마이리얼트립 인턴",t:"강원관광재단 프로모션 페이지 기획",one:"데이터 분석을 바탕으로 강원관광재단 주최 2026 해양치유 기획전의 프로모션 전략과 페이지를 기획해 운영사로 선정되었습니다.",tags:["데이터분석","프로모션기획"],
+ {id:"myrealtrip",story:"myrealtrip",meta:[["소속","마이리얼트립 광고팀 인턴"],["담당","판매·광고 데이터 분석, CRM 프로모션 설계, 기획전 페이지 구성 및 제안서 작성"]],link:["기획전 보기","https://www.myrealtrip.com/promotions/gwto_2606"],img:"slides/myrealtrip.webp",co:"[25-2] 마이리얼트립 인턴",t:"강원관광재단 프로모션 페이지 기획",one:"데이터 분석을 바탕으로 강원관광재단 주최 2026 해양치유 기획전의 프로모션 전략과 페이지를 기획해 운영사로 선정되었습니다.",tags:["데이터분석","프로모션기획"],
   bg:"동해안 6개 시군의 해양관광 상품 판매를 늘리는 것이 목표였던 강원관광재단 기획전 운영사 공모에 참여했습니다.",
   role:"마이리얼트립 광고팀 인턴으로 운영사 공모 제안서를 작성했습니다.",
   how:["숙소를 구매한 고객이 인근 액티비티 상품도 구매할 가능성이 높다는 가설 수립","과거 크로스셀 프로모션 성과를 분석해 가설의 타당성 검토","숙소 구매 고객 대상 액티비티 시크릿 쿠폰 프로모션 기획","지역별 관광지와 관광 상품을 함께 소개하는 기획전 페이지 제안"],
@@ -363,7 +368,7 @@ function setupSnav(){if(spy){removeEventListener('scroll',spy);spy=null}const nv
  const set=id=>{if(id===cur)return;cur=id;bs.forEach(b=>b.setAttribute('aria-current',b.dataset.t===id));const ab=bs.find(b=>b.dataset.t===id);if(ab&&nv.scrollWidth>nv.clientWidth)nv.scrollTo({left:ab.offsetLeft-16,behavior:'smooth'})};
  const calc=()=>{tick=false;let id=bs[0].dataset.t;for(const b of bs){const t=document.getElementById(b.dataset.t);if(t&&t.getBoundingClientRect().top<=170)id=b.dataset.t}if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)id=bs[bs.length-1].dataset.t;set(id)};
  spy=()=>{if(!tick){tick=true;requestAnimationFrame(calc)}};addEventListener('scroll',spy,{passive:true});calc()}
-const SECS={palette:[["s-mission","Mission"],["s-positioning","Positioning"],["s-research","User Research"],["s-apps","App Services"],["s-loop","Palette Loop"]],kakao:[["k-mission","Mission"],["k-research","Research"],["k-pain","Pain"],["k-llm","LLM Role"],["k-service","Service"],["k-outcome","Outcome"]],shinhan:[["sh-mission","Mission"],["sh-research","Research"],["sh-findings","Findings"],["sh-strategy","Strategy"],["sh-features","Features"],["sh-context","Context"]],repier:[["r-challenge","Challenge"],["r-service","Service"],["r-ut","User Test"],["r-iter","Revision"]]};
+const SECS={palette:[["s-mission","Mission"],["s-positioning","Positioning"],["s-research","User Research"],["s-apps","App Services"],["s-loop","Palette Loop"]],kakao:[["k-mission","Mission"],["k-research","Research"],["k-pain","Pain"],["k-llm","LLM Role"],["k-service","Service"],["k-outcome","Outcome"]],shinhan:[["sh-mission","Mission"],["sh-research","Research"],["sh-findings","Findings"],["sh-strategy","Strategy"],["sh-features","Features"],["sh-context","Context"]],repier:[["r-challenge","Challenge"],["r-service","Service"],["r-ut","User Test"],["r-iter","Revision"]],myrealtrip:[["m-mission","Mission"],["m-approach","Approach"],["m-outcome","Outcome"]]};
 function shTab(i){document.querySelectorAll('.shtabs button').forEach((b,j)=>{b.classList.toggle('on',i===j);b.setAttribute('aria-selected',i===j)});document.querySelectorAll('.shpane').forEach((d,j)=>d.hidden=i!==j)}
 const STORY={palette:`
 <section id="s-mission"><p class="lbl">01 / MISSION</p>
@@ -580,6 +585,29 @@ const STORY={palette:`
 <tr><td>스탬프·할인만으로는 반복 참여 동기가 부족함</td><td><b>전략 제안</b> · 계절별 야시장 테마와 월별 로컬 브랜드 팝업으로 새로운 방문 이유 마련</td></tr>
 </tbody></table>
 </section>
+`,myrealtrip:`
+<section id="m-mission"><p class="lbl">01 / MISSION</p><h2>동해안 해양관광 상품의 판매 목표를<br>실행 가능한 프로모션으로 구체화했습니다.</h2>
+<p class="lead">강원관광재단 해양레저관광 활성화 캠페인의 일환으로, 동해안 6개 시군의 해양치유·요트체험 상품 판매를 확대하는 운영안을 제안했습니다.</p>
+<div class="mbar"><span>Mission</span><p>2026년 5~10월, 강원 동해안 지역 해양관광 상품 <b>15,000건 이상</b> 판매</p></div></section>
+
+<section id="m-approach"><p class="lbl">02 / APPROACH</p><h2>판매 데이터로 목표를 쪼개고,<br>가설을 검증해 프로모션을 설계했습니다.</h2>
+<div class="appr">
+<ol class="steps">
+<li class="grp">목표 구체화</li>
+<li><b>1</b><p>전년도 동기간의 동해안 6개 지역 해양관광 상품 판매량 확인</p></li>
+<li><b>2</b><p>1월 YoY를 적용해 올해 판매 기대치를 산출하고, 목표 달성에 필요한 신규 구매 규모 도출</p></li>
+<li class="grp">가설 검증</li>
+<li><b>3</b><p>동해안 숙소 구매자는 이미 방문을 계획하고 있어, 액티비티를 제안하면 전환 확률이 높을 것이라는 가설 설정</p></li>
+<li><b>4</b><p>과거 숙소–액티비티 크로스셀 프로모션 성과 데이터로 가설의 타당성 검증</p></li>
+<li class="grp">프로모션 설계</li>
+<li><b>5</b><p>숙소 구매자에게 시크릿 쿠폰을 보내는 CRM 프로모션을 설계하고, 지역 체험 상품을 제안하는 기획전 페이지 기획</p></li>
+</ol>
+<figure class="mshots"><div><img src="slides/mrt_poster.webp" alt="파도 타고 떠나는 힐링 강원 여행, 내가 바라던 바다 기획전 메인 화면" loading="lazy"><img src="slides/mrt_coupon.webp" alt="3천원, 5천원, 50% 시크릿 쿠폰을 안내하는 기획전 쿠폰 영역" loading="lazy"></div><figcaption>마이리얼트립 내 기획전 화면</figcaption></figure>
+</div>
+<div class="mflow"><span>숙소 구매</span><span>시크릿 쿠폰 안내</span><span>기획전 상품 탐색</span><span>액티비티 구매</span></div></section>
+
+<section id="m-outcome"><p class="lbl">03 / OUTCOME</p><h2>제안한 운영안으로<br>기획전 운영사에 선정되었습니다.</h2>
+<p class="lead">마이리얼트립이 강원관광재단 2026 해양치유 기획전의 운영사로 최종 선정되어, 제안한 기획전이 실제 페이지로 운영되었습니다.</p></section>
 `};
 function renderP(i){const p=P[i];const $=id=>document.getElementById(id);
  $('dC').textContent=p.co;$('dT').innerHTML=p.tb||esc(p.t);$('dO').textContent=p.one;$('dI').src=p.img;$('dI').alt=p.t+' 표지';
