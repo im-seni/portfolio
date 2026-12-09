@@ -208,6 +208,13 @@ body[data-v=home] .logo{visibility:hidden}
 .cover{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px;box-shadow:0 24px 50px -28px rgba(10,26,110,.5);background:var(--soft)}
 .meta{display:flex;flex-wrap:wrap;gap:10px 36px;margin:22px 0 0}.meta div{display:flex;gap:10px;font-size:15px}.meta dt{color:var(--mute)}.meta dd{margin:0;font-weight:600;color:var(--blk)}
 .cs section{padding:clamp(48px,7vw,88px) 0 0}
+.finds{margin:8px 0 28px}.finds>div{border-top:3px solid var(--line);padding-top:16px}.finds small{display:block;font-size:13px;color:var(--mute);margin-bottom:10px}.finds h3{font-size:18.5px;font-weight:700;color:var(--blk);margin:0 0 8px}.finds p{margin:0;color:var(--mute);font-size:15px;line-height:1.75}
+.hl{background:#eaf2fd;color:#0a1a6e;border-radius:16px;padding:24px 28px;margin:0 0 16px;font-size:18px;font-weight:700;line-height:1.65}.hl small{display:block;font-size:13px;font-weight:700;color:#2f5cff;margin-bottom:6px}
+#k-llm .hl{margin-top:16px}
+.flow{display:grid;gap:40px;margin-top:36px}.step{display:grid;gap:14px}.step .card{background:none;padding:0 0 0 18px;border-left:3px solid #2f5cff;border-radius:0}.step .card p{max-width:46em}.step .fig-img{margin:0}
+.fb{gap:32px}.fb h3{font-size:18px;font-weight:800;color:var(--blk);margin:0 0 6px}.fb ul{list-style:none;margin:0;padding:0}.fb li{padding:16px 0;border-bottom:1px solid var(--line)}.fb li b{display:block;font-weight:600;color:var(--blk);font-size:16.5px}.fb li span{font-size:13.5px;color:var(--mute)}.fb li.note{font-size:14px;color:var(--mute);line-height:1.7;border:0}
+.ctab td b{font-weight:700}
+
 #dNav{display:contents}
 .snav{position:sticky;top:68px;z-index:10;display:flex;gap:4px;overflow-x:auto;background:var(--bg);border-bottom:1px solid var(--line);margin:40px 0 0;padding:8px 0;scrollbar-width:none}
 .snav::-webkit-scrollbar{display:none}
@@ -280,7 +287,7 @@ const P=[
   role:"경쟁사 분석과 핵심 성공 요인(KSF) 정의, 포지셔닝 검토를 맡았습니다.",
   how:["대학생의 AI 활용 맥락에서 KSF 5가지 정의: 한국어 표현력, 디자인 전문성, 정보 신뢰성, 사용 편의성, 프롬프팅 효율성","주요 경쟁 서비스와 5개 축으로 비교하고 레이더 차트로 시각화","강의 자료를 1분 쇼츠와 퀴즈로 바꿔 주는 앱 서비스 shortcut 제안"],
   out:null},
- {id:"kakao",img:"slides/kakao.webp",co:"[26-1] 카카오모빌리티 산학협력",t:"비수도권의 공항 이동 경험 개선을 위한 LLM 서비스 설계",one:"비수도권 2030의 인천공항 이동 과정에서 발생하는 불편과 LLM 활용 수요를 파악하고, 이동 경험을 개선하는 LLM 기반 서비스를 기획했습니다.",tags:["LLM서비스","유저리서치","서비스기획"],
+ {id:"kakao",story:"kakao",meta:[["기간","2026.05 – 2026.06"],["팀","5인"],["담당","설문조사 분석, IDI 진행 및 VoC 분석"]],img:"slides/kakao.webp",co:"[26-1] 카카오모빌리티 산학협력",t:"비수도권의 공항 이동 경험 개선을 위한 LLM 서비스 설계",one:"비수도권 2030의 인천공항 이동 과정에서 발생하는 불편과 LLM 활용 수요를 파악하고, 이동 경험을 개선하는 LLM 기반 서비스를 기획했습니다.",tags:["LLM서비스","유저리서치","서비스기획"],
   bg:"비수도권에 사는 2030이 인천공항까지 이동할 때 겪는 정보 탐색의 어려움을 LLM 기반 서비스로 풀 수 있는지 검증했습니다.",
   role:"리서치 설계부터 분석, 페르소나 도출까지 리서치 전 과정을 맡았습니다.",
   how:["1단계: 약 300명 규모 설문으로 일반적인 AI 검색 행태 파악","2단계: 세 가지 이동 시나리오로 심층 인터뷰와 사용성 테스트 진행","3단계: 정량 설문과 공항 교통수단 선택 데이터의 통계 분석","VOC 어피니티 다이어그램, 사용자 여정 지도, 페르소나 2종 도출"],
@@ -340,7 +347,7 @@ function setupSnav(){if(spy){removeEventListener('scroll',spy);spy=null}const nv
  const set=id=>{if(id===cur)return;cur=id;bs.forEach(b=>b.setAttribute('aria-current',b.dataset.t===id));const ab=bs.find(b=>b.dataset.t===id);if(ab&&nv.scrollWidth>nv.clientWidth)nv.scrollTo({left:ab.offsetLeft-16,behavior:'smooth'})};
  const calc=()=>{tick=false;let id=bs[0].dataset.t;for(const b of bs){const t=document.getElementById(b.dataset.t);if(t&&t.getBoundingClientRect().top<=170)id=b.dataset.t}if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)id=bs[bs.length-1].dataset.t;set(id)};
  spy=()=>{if(!tick){tick=true;requestAnimationFrame(calc)}};addEventListener('scroll',spy,{passive:true});calc()}
-const SECS={palette:[["s-mission","Mission"],["s-positioning","Positioning"],["s-research","User Research"],["s-apps","App Services"],["s-loop","Palette Loop"]]};
+const SECS={palette:[["s-mission","Mission"],["s-positioning","Positioning"],["s-research","User Research"],["s-apps","App Services"],["s-loop","Palette Loop"]],kakao:[["k-mission","Mission"],["k-research","Research"],["k-pain","Pain"],["k-llm","LLM Role"],["k-service","Service"],["k-outcome","Outcome"]]};
 const STORY={palette:`
 <section id="s-mission"><p class="lbl">01 / MISSION</p>
 <div class="g3">
@@ -389,6 +396,64 @@ const STORY={palette:`
 <li><b>Step 2</b><div><strong>잠재 유저 대상 브랜드 인지도 제고</strong><span>크리에이터 광고로 활용 사례 홍보, 셀러브리티 마케팅</span></div></li>
 <li><b>Step 3</b><div><strong>온·오프라인 체험 기회 확대</strong><span>대학교 AX 캠프, 대학생 공모전으로 창작 경험 제공</span></div></li>
 <li><b>Step 4</b><div><strong>신규 유저 유입</strong><span>유입된 유저가 다시 리텐션 루프로 연결</span></div></li></ol></div>
+</div></section>`,kakao:`
+<section id="k-mission"><p class="lbl">01 / MISSION</p>
+<div class="g2">
+<div class="card"><small>MISSION 1</small><h3>비수도권 고유의 이동 불편 도출</h3><p>수도권 출발자와의 비교를 통해 비수도권 2030이 인천공항 이동 과정에서 겪는 고유한 불편과 발생 맥락을 파악합니다.</p></div>
+<div class="card"><small>MISSION 2</small><h3>LLM 개입 영역 발굴 및 서비스 기획</h3><p>기존 지도·검색 서비스로 충분히 해결되지 않는 불편 중 LLM이 추가적인 가치를 제공할 수 있는 영역을 찾고, 이를 해소하는 서비스를 기획합니다.</p></div>
+</div></section>
+
+<section id="k-research"><p class="lbl">02 / RESEARCH APPROACH</p><h2>‘이동의 특수성’과 ‘LLM 활용 가능성’을<br>두 축으로 나누어 조사했습니다.</h2>
+<p class="lead">일상에서의 LLM 활용 행태와 공항 이동의 실제 맥락을 함께 살펴보며, 기술 활용 가능성을 사용자 문제와 연결했습니다.</p>
+<table class="ctab"><thead><tr><th style="width:9em">조사 축</th><th>핵심 질문</th><th style="width:7em">방법</th></tr></thead><tbody>
+<tr><td><b>LLM 활용 행태</b></td><td>2030은 어떤 정보 탐색에 LLM을 사용하며, 어디에서 불편을 느끼는가?</td><td>1차 설문</td></tr>
+<tr><td><b>지역별 이동 차이</b></td><td>수도권·비수도권 출발자의 공항 이동은 어떻게 다른가? 비수도권 내 인프라 차이는 어떤 영향을 주는가?</td><td>1차 IDI · 2차 설문</td></tr>
+<tr><td><b>행동과 판단 맥락</b></td><td>어느 순간 판단이 어려워지고, 기존 채널 대신 LLM을 사용할 이유는 무엇인가?</td><td>2차 IDI</td></tr>
+</tbody></table></section>
+
+<section id="k-pain"><p class="lbl">03 / MISSION 1 — FINDING THE PAIN</p><h2>핵심은 긴 이동 거리보다,<br>한 번의 실패가 전체 여정에 미치는 부담이었습니다.</h2>
+<div class="g3 finds">
+<div><small>발견 01</small><h3>피하기 어려운 다구간 환승</h3><p>비수도권 출발자는 환승을 피하고 싶어도 긴 이동 거리와 수단의 제약으로 여러 구간을 연결해야 했습니다.</p></div>
+<div><small>발견 02</small><h3>연쇄적인 지연 위험</h3><p>예매가 필요한 교통수단을 놓치면 이후 환승과 항공 일정까지 영향을 받아, 경로 선택의 실패 비용이 컸습니다.</p></div>
+<div><small>발견 03</small><h3>낯선 교통 체계의 인지 부담</h3><p>수도권 교통에 익숙하지 않을수록 경로를 이해하고 환승 동선을 판단하는 데 어려움을 겪었습니다.</p></div>
+</div>
+<div class="hl"><small>문제 정의</small>“가장 빠른 길”을 찾는 것을 넘어,<br>“내가 무리 없이 도착할 수 있는 여정”인지 판단하기 어렵다.</div>
+<div class="g2">
+<div class="card"><h3>이동 전 · 계획의 불확실성</h3><p>경로·후기·예매 정보를 여러 채널에서 찾아 비교하고, 환승 시간과 수하물 조건을 스스로 판단해야 합니다.</p></div>
+<div class="card"><h3>이동 중 · 실행의 불확실성</h3><p>낯선 환승 지점에서 올바른 동선을 찾고, 지연이나 탑승 실패가 발생하면 대안을 다시 결정해야 합니다.</p></div>
+</div></section>
+
+<section id="k-llm"><p class="lbl">04 / DEFINING THE LLM ROLE</p><h2>지도 앱의 강점은 연결하고,<br>LLM은 복합 조건의 해석과 판단을 돕도록 했습니다.</h2>
+<p class="lead">리서치에서는 LLM에 대한 기대와 함께 실시간성·정확도·시각 정보 부족에 대한 우려가 나타났습니다. 이를 바탕으로 지도와 예매 기능을 활용하면서, LLM이 비교·설명·개인화를 지원하는 역할을 설정했습니다.</p>
+<div class="g2">
+<div class="card"><small>기존 채널에 기대하는 역할</small><h3>정확한 위치와 실시간 정보</h3><p>배차 시간, 환승 거점, 지도와 시각 정보는 기존 지도·교통 서비스에 대한 신뢰가 높았습니다.</p></div>
+<div class="card"><small>LLM에 기대하는 역할</small><h3>내 상황을 반영한 비교와 설명</h3><p>수하물·동행인·도착 시각 등 복합 조건을 반영하고, 경로와 후기를 비교·요약해 판단을 보조하도록 했습니다.</p></div>
+</div>
+<div class="hl"><small>서비스 방향</small>정보 탐색에서 멈추지 않고,<br>사용자가 이해하고 다음 행동을 선택할 수 있도록 지원</div></section>
+
+<section id="k-service"><p class="lbl">05 / MISSION 2 — SERVICE DESIGN</p><h2>‘공항가자’<br>계획부터 환승까지 이어지는 맞춤형 이동 어시스턴트</h2>
+<figure class="fig-img"><img src="slides/kakao_47.webp" alt="공항가자 서비스 컨셉: 리스크 평가 LLM, 통합 예매 서비스, 길안내 도우미 LLM" loading="lazy"></figure>
+<table class="ctab"><thead><tr><th style="width:11em">사용자 문제</th><th style="width:9em">핵심 기능</th><th>기획한 이용 경험</th></tr></thead><tbody>
+<tr><td><b>내 조건에서 어떤 경로가 적합한지 판단하기 어려움</b></td><td><b>리스크 평가 LLM</b></td><td>항공 일정과 여정 조건을 반영해 경로별 비용·위험 요인을 비교하고 자연어로 추가 질문</td></tr>
+<tr><td><b>수단별 예매 채널이 분산됨</b></td><td><b>통합 예매 연결</b></td><td>선택한 경로에서 카카오 T 예매 페이지로 이어져 탐색과 실행 사이의 부담 완화</td></tr>
+<tr><td><b>환승 동선이 낯설고 돌발 상황 대응이 어려움</b></td><td><b>길안내 도우미 LLM</b></td><td>사진·자연어 기반 단계별 안내와 상황에 맞는 대안 경로·택시 호출 연결</td></tr>
+</tbody></table>
+<div class="flow">
+<div class="step"><div class="card"><small>진입</small><h3>항공 일정과 연결</h3><p>항공권 예매 이후 알림톡 또는 카카오 T ‘해외갈 때’ 메뉴에서 공항가자에 진입합니다.</p></div><figure class="fig-img"><img src="slides/kakao_51.webp" alt="항공권 예매 알림톡에서 공항가자로 진입하는 흐름" loading="lazy"></figure></div>
+<div class="step"><div class="card"><small>계획</small><h3>조건 입력 → 비교 → 예매</h3><p>여정 조건을 반영한 경로를 비교하고, 추가 질문과 실행 버튼으로 예매까지 이어갑니다.</p></div><figure class="fig-img"><img src="slides/kakao_63.webp" alt="이동 성향과 수도권 교통 익숙도를 입력하고 AI 추천 경로를 받는 화면" loading="lazy"></figure></div>
+<div class="step"><div class="card"><small>이동</small><h3>사전 안내 → 환승 → 대안</h3><p>주요 거점 도착 전 안내를 받고, 필요할 때 동선 이미지와 대체 경로를 확인합니다.</p></div><figure class="fig-img"><img src="slides/kakao_67.webp" alt="주요 거점 도착 전 푸시 알림과 이동 수단 지연 시 대안 제시 화면" loading="lazy"></figure></div>
+</div></section>
+
+<section id="k-outcome"><p class="lbl">06 / USER FEEDBACK &amp; OUTCOME</p><h2>프로토타입으로 이용 흐름을 확인하고,<br>안내 정보의 유지 조건까지 점검했습니다.</h2>
+<p class="lead">5년 이상 비수도권 거주 경험이 있는 20대 학회원 3명을 대상으로 기능 탐색 편의성과 인터페이스의 직관성을 확인했습니다.</p>
+<div class="g2 fb">
+<div><h3>긍정적으로 평가한 점</h3><ul>
+<li><b>사진을 함께 제공해 환승 상황을 이해하기 쉬움</b><span>사용자 테스트 피드백 요약</span></li>
+<li><b>전체 여정과 비용을 함께 비교할 수 있음</b><span>사용자 테스트 피드백 요약</span></li>
+<li><b>예상치 못한 지연 상황에서 대안을 찾는 데 유용함</b><span>사용자 테스트 피드백 요약</span></li></ul></div>
+<div><h3>추가로 확인한 과제</h3><ul>
+<li><b>안내 사진을 최신 상태로 유지할 필요</b><span>사용자 테스트 피드백 요약</span></li>
+<li class="note">NDA 준수로 학회원 대상의 소규모 테스트를 진행했습니다. 실제 이동 환경에서의 효과나 전체 타깃의 반응으로 일반화하기에는 한계가 있습니다.</li></ul></div>
 </div></section>`};
 function renderP(i){const p=P[i];const $=id=>document.getElementById(id);
  $('dC').textContent=p.co;$('dT').textContent=p.t;$('dO').textContent=p.one;$('dI').src=p.img;$('dI').alt=p.t+' 표지';
