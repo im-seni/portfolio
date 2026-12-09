@@ -205,7 +205,7 @@ body[data-v=home] .logo{visibility:hidden}
 .dhd .co{font-size:15px;font-weight:700;color:var(--acc)}
 .dhd h1{font-size:clamp(28px,3.8vw,46px);font-weight:800;letter-spacing:-.04em;color:var(--blk);margin:10px 0 16px}
 .dhd p{margin:0 0 14px;color:var(--blk);font-size:17px;max-width:44em}
-.dhd .plink a{color:var(--acc);font-weight:700;font-size:16px;text-decoration:underline;text-underline-offset:4px}.dhd .plink[hidden]{display:none}
+.dtt{display:flex;align-items:flex-end;gap:14px 28px;margin:10px 0 16px}.dtt h1{margin:0;flex:0 1 auto;min-width:0}.dtt .plink{flex:none;margin-bottom:6px}@media(max-width:720px){.dtt{flex-wrap:wrap}}.dhd .plink a{display:inline-block;background:#1d3ff0;color:#fff;font-weight:700;font-size:15px;padding:11px 20px;border-radius:999px;text-decoration:none;white-space:nowrap;transition:background .15s,color .15s}.dhd .plink a:hover,.dhd .plink a:focus-visible{background:#eaf2fd;color:#1d3ff0}.dhd .plink[hidden]{display:none}
 .exhd{margin:56px 0 18px;padding-top:28px;border-top:1px solid var(--line)}.exhd small{display:inline-block;background:#eaf2fd;color:#1d3ff0;padding:4px 14px;border-radius:999px;font-size:13.5px;font-weight:700;margin-bottom:12px}.exhd h3{font-size:22px;font-weight:700;color:var(--blk);margin:0}
 #sh-strategy .fig-img{margin:32px 0 36px}
 .cover{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px;box-shadow:0 24px 50px -28px rgba(10,26,110,.5);background:var(--soft)}
@@ -271,7 +271,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
 </style>
 <section class="view detail" id="v-detail" aria-label="프로젝트 상세"><div class="wrap">
   <a class="back" href="#projects">← 전체 프로젝트</a>
-  <div class="dhd"><div class="co" id="dC"></div><h1 id="dT"></h1><p id="dO"></p><p class="plink" id="dL"></p><div class="ht" id="dH"></div><dl class="meta" id="dM"></dl></div>
+  <div class="dhd"><div class="co" id="dC"></div><div class="dtt"><h1 id="dT"></h1><span class="plink" id="dL"></span></div><p id="dO"></p><div class="ht" id="dH"></div><dl class="meta" id="dM"></dl></div>
   <img class="cover" id="dI" alt="">
   <div id="dNav"></div>
   <dl class="db" id="dB"></dl>
@@ -300,7 +300,7 @@ const P=[
   role:"리서치 설계부터 분석, 페르소나 도출까지 리서치 전 과정을 맡았습니다.",
   how:["1단계: 약 300명 규모 설문으로 일반적인 AI 검색 행태 파악","2단계: 세 가지 이동 시나리오로 심층 인터뷰와 사용성 테스트 진행","3단계: 정량 설문과 공항 교통수단 선택 데이터의 통계 분석","VOC 어피니티 다이어그램, 사용자 여정 지도, 페르소나 2종 도출"],
   out:"리서치 결과를 하나의 문제 정의로 연결해, 이동 전·이동 중 단계에서 먼저 안내해 주는 서비스 '공항가자'를 설계했습니다."},
- {id:"shinhan",story:"shinhan",link:["SOL MILI 프로토타입 보기","https://www.figma.com/proto/TP9YmeQXIogCyHBq2HEsdJ/26-2-%EC%8B%A0%ED%95%9C%EC%B9%B4%EB%93%9C?node-id=707-4037&p=f&scaling=contain&content-scaling=responsive&page-id=707%3A4036&starting-point-node-id=707%3A4037"],meta:[["기간","2026.09 – 2026.10"],["팀","4인"],["담당","설문 분석, 유사 서비스 조사, 금융 로드맵 프로토타입 제작"]],img:"slides/shinhan.webp",co:"[26-2] 신한카드 산학협력",t:"나라사랑카드 유입 20대 남성 고객의 LTV 극대화를 위한 신규 서비스 제안",one:"나라사랑카드 고객의 전역 후 신한카드 지속 이용을 유도하기 위해, 복무 중 축적한 데이터와 자산을 전역 후 금융 여정으로 연결하는 서비스를 제안했습니다.",tags:["금융여정설계","서비스기획"],
+ {id:"shinhan",story:"shinhan",link:["프로토타입 보기","https://www.figma.com/proto/TP9YmeQXIogCyHBq2HEsdJ/26-2-%EC%8B%A0%ED%95%9C%EC%B9%B4%EB%93%9C?node-id=707-4037&p=f&scaling=contain&content-scaling=responsive&page-id=707%3A4036&starting-point-node-id=707%3A4037"],meta:[["기간","2026.09 – 2026.10"],["팀","4인"],["담당","설문 분석, 유사 서비스 조사, 금융 로드맵 프로토타입 제작"]],img:"slides/shinhan.webp",co:"[26-2] 신한카드 산학협력",t:"나라사랑카드 유입 20대 남성 고객의 LTV 극대화를 위한 신규 서비스 제안",one:"나라사랑카드 고객의 전역 후 신한카드 지속 이용을 유도하기 위해, 복무 중 축적한 데이터와 자산을 전역 후 금융 여정으로 연결하는 서비스를 제안했습니다.",tags:["금융여정설계","서비스기획"],
   bg:"나라사랑카드로 신한카드에 처음 들어온 20대 남성 고객이 전역 이후에도 계속 머물도록, 고객 생애 가치(LTV)를 높이는 신규 서비스를 기획했습니다.",
   role:null,
   how:["MILI 프로필: 복무 상태와 전역 이후까지 이어지는 고객 정보","MILI 금융 로드맵: 받은 군적금과 활용 계획을 한눈에 관리","자산핏(전역 자금 설계)과 카드핏(소비 맞춤 카드)으로 금융 여정 설계"],
@@ -514,9 +514,8 @@ const STORY={palette:`
 <div><h3>복무 중</h3><p>복무 일정과 PX 혜택을 안내하고, 전역 후 활용할 자산 상품을 미리 탐색하도록 돕습니다.</p></div>
 <div><h3>전역 후</h3><p>일상 소비 혜택을 보여주고, 복무 중 살펴본 상품과 변화한 소비에 맞는 후속 상품을 연결합니다.</p></div>
 </div>
-<div class="exhd"><small>핵심 기능 예시</small><h3>금융 로드맵: 다음 금융 선택이 신한에서 이루어지도록</h3></div>
+<div class="exhd"><small>핵심 기능 예시</small><h3>금융 로드맵: 복무 중 관심 상품을 목돈 수령 후 사용할 수 있도록</h3></div>
 
-<div class="hl soft"><small>자산핏</small>복무 중 관심 상품을, 목돈 수령 후의 선택으로</div>
 <div class="flow">
 <div class="step"><div class="card"><small>입대 전</small><h3>예상 수령액 미리 보기 · 가입 알림</h3><p>군적금으로 전역 시 받을 금액을 원금·정부 매칭지원금·이자로 나눠 보여주고, 가입 조건과 알림으로 신청 시기를 놓치지 않게 합니다.</p></div><figure class="fig-img"><img src="slides/sh_48.webp" alt="입대 전 군적금 예상 수령액과 가입 알림 화면" loading="lazy"></figure></div>
 <div class="step"><div class="card"><small>복무 중</small><h3>MY 포트 연결 · 전역 후 가입할 적금</h3><p>지금까지 모은 금액과 예상 수령액을 함께 보여주고, 전역 후 가입 가능한 청년 적금을 복무 중에 미리 노출합니다. 알림을 켜두면 신청 기간이 열릴 때 알려줍니다.</p></div><figure class="fig-img"><img src="slides/sh_49.webp" alt="복무 중 MY 포트 연결과 전역 후 가입할 적금 화면" loading="lazy"></figure></div>
