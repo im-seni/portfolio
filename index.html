@@ -205,7 +205,7 @@ body[data-v=home] .logo{visibility:hidden}
 .dhd .co{font-size:15px;font-weight:700;color:var(--acc)}
 .dhd h1{font-size:clamp(28px,3.8vw,46px);font-weight:800;letter-spacing:-.04em;color:var(--blk);margin:10px 0 16px}
 .dhd p{margin:0 0 14px;color:var(--blk);font-size:17px;max-width:44em}
-.dhd .plink{display:inline-block;vertical-align:.28em;margin-left:16px;background:#0a1a6e;color:#fff;font-size:16px;font-weight:700;letter-spacing:0;padding:9px 20px;border-radius:999px;text-decoration:none;white-space:nowrap;transition:background .15s,color .15s}.dhd .plink:hover,.dhd .plink:focus-visible{background:#eaf2fd;color:#1d3ff0}}
+.dhd .ht[hidden]{display:none}.dhd .plink{display:inline-block;vertical-align:.28em;margin-left:16px;background:#0a1a6e;color:#fff;font-size:16px;font-weight:700;letter-spacing:0;padding:9px 20px;border-radius:999px;text-decoration:none;white-space:nowrap;transition:background .15s,color .15s}.dhd .plink:hover,.dhd .plink:focus-visible{background:#eaf2fd;color:#1d3ff0}}
 .exhd{margin:56px 0 18px;padding-top:28px;border-top:1px solid var(--line)}.exhd small{display:inline-block;background:#eaf2fd;color:#1d3ff0;padding:4px 14px;border-radius:999px;font-size:13.5px;font-weight:700;margin-bottom:12px}.exhd h3{font-size:22px;font-weight:700;color:var(--blk);margin:0}
 #sh-strategy .fig-img{margin:32px 0 36px}
 .cover{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px;box-shadow:0 24px 50px -28px rgba(10,26,110,.5);background:var(--soft)}
@@ -308,7 +308,7 @@ const P=[
   role:"리서치 설계부터 분석, 페르소나 도출까지 리서치 전 과정을 맡았습니다.",
   how:["1단계: 약 300명 규모 설문으로 일반적인 AI 검색 행태 파악","2단계: 세 가지 이동 시나리오로 심층 인터뷰와 사용성 테스트 진행","3단계: 정량 설문과 공항 교통수단 선택 데이터의 통계 분석","VOC 어피니티 다이어그램, 사용자 여정 지도, 페르소나 2종 도출"],
   out:"리서치 결과를 하나의 문제 정의로 연결해, 이동 전·이동 중 단계에서 먼저 안내해 주는 서비스 '공항가자'를 설계했습니다."},
- {id:"shinhan",story:"shinhan",tb:"나라사랑카드 유입 20대 남성 고객의<br>LTV 극대화를 위한 신규 서비스 제안",link:["프로토타입 보기","https://www.figma.com/proto/TP9YmeQXIogCyHBq2HEsdJ/26-2-%EC%8B%A0%ED%95%9C%EC%B9%B4%EB%93%9C?node-id=707-4037&p=f&scaling=contain&content-scaling=responsive&page-id=707%3A4036&starting-point-node-id=707%3A4037"],meta:[["기간","2026.09 – 2026.10"],["팀","4인"],["담당","설문 분석, 유사 서비스 조사, 금융 로드맵 프로토타입 제작"]],img:"slides/shinhan.webp",co:"[26-2] 신한카드 산학협력",t:"나라사랑카드 유입 20대 남성 고객의 LTV 극대화를 위한 신규 서비스 제안",one:"나라사랑카드 고객의 전역 후 신한카드 지속 이용을 유도하기 위해, 복무 중 축적한 데이터와 자산을 전역 후 금융 여정으로 연결하는 서비스를 제안했습니다.",tags:["금융여정설계","서비스기획"],
+ {id:"shinhan",story:"shinhan",noTags:true,tb:"나라사랑카드 유입 20대 남성 고객의<br>LTV 극대화를 위한 신규 서비스 제안",link:["프로토타입 보기","https://www.figma.com/proto/TP9YmeQXIogCyHBq2HEsdJ/26-2-%EC%8B%A0%ED%95%9C%EC%B9%B4%EB%93%9C?node-id=707-4037&p=f&scaling=contain&content-scaling=responsive&page-id=707%3A4036&starting-point-node-id=707%3A4037"],meta:[["기간","2026.09 – 2026.10"],["팀","4인"],["담당","설문 분석, 유사 서비스 조사, 금융 로드맵 프로토타입 제작"]],img:"slides/shinhan.webp",co:"[26-2] 신한카드 산학협력",t:"나라사랑카드 유입 20대 남성 고객의 LTV 극대화를 위한 신규 서비스 제안",one:"나라사랑카드 고객의 전역 후 신한카드 지속 이용을 유도하기 위해, 복무 중 축적한 데이터와 자산을 전역 후 금융 여정으로 연결하는 서비스를 제안했습니다.",tags:["금융여정설계","서비스기획"],
   bg:"나라사랑카드로 신한카드에 처음 들어온 20대 남성 고객이 전역 이후에도 계속 머물도록, 고객 생애 가치(LTV)를 높이는 신규 서비스를 기획했습니다.",
   role:null,
   how:["MILI 프로필: 복무 상태와 전역 이후까지 이어지는 고객 정보","MILI 금융 로드맵: 받은 군적금과 활용 계획을 한눈에 관리","자산핏(전역 자금 설계)과 카드핏(소비 맞춤 카드)으로 금융 여정 설계"],
@@ -594,7 +594,7 @@ const STORY={palette:`
 `};
 function renderP(i){const p=P[i];const $=id=>document.getElementById(id);
  $('dC').textContent=p.co;$('dT').innerHTML=p.tb||esc(p.t);$('dO').textContent=p.one;$('dI').src=p.img;$('dI').alt=p.t+' 표지';
- $('dH').innerHTML=p.tags.map(t=>`<span>#${esc(t)}</span>`).join('');
+ $('dH').innerHTML=p.noTags?'':p.tags.map(t=>`<span>#${esc(t)}</span>`).join('');$('dH').hidden=!!p.noTags;
  const mt=(p.meta||[]).map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('');$('dM').innerHTML=mt;if(p.link)$('dT').insertAdjacentHTML('beforeend',`<a class="plink" href="${esc(p.link[1])}" target="_blank" rel="noopener">${esc(p.link[0])}</a>`);$('dNav').innerHTML=p.story?`<div class="snav" id="snav">${SECS[p.story].map(([id,l])=>`<button data-t="${id}">${l}</button>`).join('')}</div>`:'';$('dS').innerHTML=p.story?STORY[p.story]:'';setupSnav();$('dB').hidden=!!p.story;
  $('dB').innerHTML=`<dt>배경</dt><dd>${esc(p.bg)}</dd><dt>역할</dt><dd>${p.role?esc(p.role):blank('직접 채울 부분: 맡은 역할과 기여 범위')}</dd><dt>방법</dt><dd>${p.how?`<ul>${p.how.map(h=>`<li>${esc(h)}</li>`).join('')}</ul>`:blank('직접 채울 부분: 진행 과정과 방법')}</dd><dt>결과</dt><dd>${p.out?esc(p.out):blank('직접 채울 부분: 성과 (수치는 공개 가능한 범위로 일반화)')}</dd>`;
  const pv=P[(i-1+P.length)%P.length],nx=P[(i+1)%P.length];
