@@ -240,9 +240,11 @@ body[data-v=home] .logo{visibility:hidden}
 .card.mine{border:2px solid var(--hd);background:var(--soft)}
 .callout{border-left:4px solid var(--hd);padding:6px 0 6px 22px;margin:32px 0 18px;font-size:18px;font-weight:700;color:var(--blk)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}.chips span{border:1.5px solid var(--line);border-radius:10px;padding:8px 14px;font-size:14.5px;font-weight:600;color:var(--blk)}
+.subh{font-size:19px;font-weight:700;color:var(--blk);margin:36px 0 16px;line-height:1.6}.charts{margin-bottom:20px}.bars{margin:0}.bars figcaption h3{margin-top:4px}.bars ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}.bars li{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"l v" "t t";gap:6px 10px;font-size:14px;color:var(--blk)}.bars .bl{grid-area:l}.bars b{grid-area:v;text-align:right;font-weight:700;white-space:nowrap}.bars .bt{grid-area:t;height:10px;background:var(--line);border-radius:0 4px 4px 0}.bars .bt i{display:block;height:100%;background:#9db8ff;border-radius:0 4px 4px 0}.bars li.top .bt i{background:#2f5cff}.bars li.top b{color:var(--acc)}
+body{word-break:keep-all;overflow-wrap:break-word}
 .card .note{font-size:13px;color:var(--mute);margin-top:10px}
 .shtabs{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 18px}.shtabs button{font:inherit;font-size:15px;font-weight:600;padding:11px 18px;border-radius:10px;border:1px solid var(--line);background:var(--soft);color:var(--blk);cursor:pointer}.shtabs button.on{background:#1d3ff0;border-color:#1d3ff0;color:#fff}.shpane[hidden]{display:none}.hl.soft{background:var(--soft);color:var(--blk)}
-.proto{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#f3f4f8;height:min(80vh,760px)}.proto iframe{display:block;width:100%;height:100%;border:0}.protolink{margin-top:12px;font-size:15px}.protolink a{color:var(--acc);font-weight:600}
+.proto{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#f3f4f8;height:min(80vh,760px)}.proto iframe{display:block;width:100%;height:100%;border:0}.protolink{margin:4px 0 0;font-size:17px}.protolink a{color:var(--acc);font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .ctab{width:100%;border-collapse:collapse;margin:0 0 20px;font-size:15px}.ctab th{background:var(--soft);text-align:left;padding:14px 16px;color:var(--blk)}.ctab td{padding:16px;border-bottom:1px solid var(--line);color:var(--blk)}
 .statement{background:var(--deep);color:#fff;border-radius:16px;padding:26px 28px;margin-top:20px;font-size:17px;line-height:1.75}.statement small{display:block;color:#a9c4ff;font-weight:700;font-size:13px;margin-bottom:8px}.statement b{color:#eaf2fd}
 .prop{background:var(--soft);border-radius:18px;padding:28px;margin-top:16px}.prop h3{font-size:20px;line-height:1.55;font-weight:800;color:var(--blk);margin:0 0 10px}.prop .lead{margin-bottom:20px}
@@ -458,7 +460,7 @@ const STORY={palette:`
 <li><b>안내 사진을 최신 상태로 유지할 필요</b><span>사용자 테스트 피드백 요약</span></li></ul></div>
 </div></section>`,shinhan:`
 <section id="sh-mission"><p class="lbl">01 / MISSION</p><h2>나라사랑카드로 시작된 관계가<br>새로운 금융상품 선택까지 이어지려면?</h2>
-<p class="lead">프로젝트의 미션은 나라사랑카드 유입 고객의 장기 고객 전환과 LTV 극대화였습니다. 이를 ‘관계 유지’와 ‘관계 확장’이라는 두 가지 질문으로 풀었습니다.</p>
+<p class="lead">프로젝트의 미션은 나라사랑카드 유입 고객의 장기 고객 전환과 LTV 극대화였습니다.<br>이를 ‘관계 유지’와 ‘관계 확장’이라는 두 가지 질문으로 풀었습니다.</p>
 <div class="g2">
 <div class="card"><h3>관계 유지</h3><p>전역 후에도 나라사랑카드와 신한 서비스를 계속 이용하게 하려면 어떤 서비스 가치를 전달해야 하는가?</p></div>
 <div class="card"><h3>관계 확장</h3><p>새로운 카드나 금융 상품이 필요해진 순간 신한을 선택하게 하려면 어떤 접점을 만들어야 하는가?</p></div>
@@ -471,15 +473,18 @@ const STORY={palette:`
 <tr><td><b>관계 확장</b></td><td>군적금 활용처를 언제부터 어디에서 탐색하고, 어떤 기준으로 상품을 선택하는가?</td><td>2차 설문</td></tr>
 </tbody></table></section>
 
-<section id="sh-findings"><p class="lbl">03 / KEY FINDINGS</p><h2>관성적으로 이어진 이용은,<br>새로운 금융 수요 앞에서 흔들렸습니다.</h2>
+<section id="sh-findings"><p class="lbl">03 / KEY FINDINGS</p><h2>사용자는 전역 후에도 신한을 관성적으로 사용하나,<br>새로운 금융 수요 발생 시 외부 채널에서 탐색해 이탈합니다.</h2>
 <div class="g3 finds">
 <div><small>발견 01 · 지속 이용</small><h3>관계 유지 ≠ 주거래</h3><p>전역 후에도 나라사랑카드나 발급사 상품을 이용하지만, 이것이 주거래 관계를 의미하지는 않았습니다. 익숙함으로 이어지는 이용도 존재했습니다.</p></div>
 <div><small>발견 02 · 이탈 계기</small><h3>필요한 순간의 제안 부재</h3><p>새로운 카드가 필요해지면 외부 채널의 추천이 선택에 영향을 주었습니다. 기존 상품의 혜택을 충분히 인지하지 못하는 문제도 확인했습니다.</p></div>
 <div><small>발견 03 · 군적금 활용</small><h3>상품을 몰라 놓치는 관계</h3><p>군적금 운용 상품을 탐색할 때, 기존 금융사의 상품을 알지 못한 채 외부에서 후보를 찾고 비교하는 부담을 겪었습니다.</p></div>
 </div>
-<div class="g2">
-<div class="card"><h3>38.9% · 연계 금융사 상품을 몰라서</h3><p>군적금 운용에 연계 금융사를 선택하지 않은 응답자의 이유 중 하나였습니다.</p><p class="note">2차 설문 하위 집단 n=18 · 복수응답</p></div>
-<div class="card"><h3>48.5% · 여러 채널의 정보 수집이 어려움</h3><p>군적금을 금융상품에 활용한 응답자들은 분산된 정보의 수집을 주요 어려움으로 꼽았습니다.</p><p class="note">2차 설문 하위 집단 n=33 · 복수응답</p></div>
+<h3 class="subh">신규 금융상품을 찾는 과정에서는, 정보를 모으고 같은 기준으로 비교하는 단계가 가장 어려웠습니다.</h3>
+<div class="g2 charts">
+<figure class="card bars"><figcaption><small>탐색 단계</small><h3>흩어진 정보를 모으기 어려움</h3></figcaption><ul><li class=top><span class="bl">여러 사이트를 오가며 필요한 정보 수집</span><span class="bt"><i style="width:80.8%"></i></span><b>48.5%</b></li><li><span class="bl">가입 조건·위험 요소 등 세부 정보 정리</span><span class="bt"><i style="width:65.7%"></i></span><b>39.4%</b></li><li><span class="bl">정보 탐색 채널 결정</span><span class="bt"><i style="width:55.5%"></i></span><b>33.3%</b></li><li><span class="bl">찾은 정보의 최신성 확인</span><span class="bt"><i style="width:25.3%"></i></span><b>15.2%</b></li><li><span class="bl">정보의 신뢰도 파악</span><span class="bt"><i style="width:20.2%"></i></span><b>12.1%</b></li><li><span class="bl">조건을 고려한 최종 수익 계산</span><span class="bt"><i style="width:20.2%"></i></span><b>12.1%</b></li></ul><p class="note">군적금 활용 상품 탐색 과정의 어려움 · 2차 설문 n=33 · 복수응답</p></figure>
+<figure class="card bars"><figcaption><small>비교·선택 단계</small><h3>조건을 한 번에 비교하기 어려움</h3></figcaption><ul><li class=top><span class="bl">후보들의 조건과 수익을 한 번에 비교</span><span class="bt"><i style="width:85.8%"></i></span><b>51.5%</b></li><li><span class="bl">가입·거래 조건 부합 여부 판단</span><span class="bt"><i style="width:70.7%"></i></span><b>42.4%</b></li><li><span class="bl">상품 설명 및 금융 용어 이해</span><span class="bt"><i style="width:70.7%"></i></span><b>42.4%</b></li><li><span class="bl">나에게 적용되는 혜택 판단</span><span class="bt"><i style="width:30.3%"></i></span><b>18.2%</b></li></ul><p class="note">금융상품 비교 및 최종 선택 단계의 어려움 · 2차 설문 n=33 · 복수응답</p></figure>
+</div>
+<div class="hl"><small>시사점</small>개인 상황에 맞는 상품 후보를 모아 보여주고,<br>조건과 혜택을 같은 기준으로 비교할 수 있도록 지원해야 합니다.</div>
 </div></section>
 
 <section id="sh-strategy"><p class="lbl">04 / SERVICE STRATEGY</p><h2>혜택을 찾아보는 페이지에서,<br>필요한 순간 먼저 제안하는 서비스로.</h2>
@@ -508,29 +513,17 @@ const STORY={palette:`
 </div>
 <div class="hl"><small>핵심 설계</small>복무 중의 탐색과 관심이<br>전역 후 다시 시작해야 하는 탐색으로 끊기지 않도록 연결</div></section>
 
-<section id="sh-roadmap"><p class="lbl">07 / MILI 금융 로드맵</p><h2>직접 기획한 금융 로드맵:<br>다음 금융 선택이 신한 안에서 이루어지도록</h2>
-<p class="lead">리서치에서 확인한 ‘상품을 몰라 외부에서 고르는’ 문제를 해결하기 위해, 자산 상품을 위한 자산핏과 카드 상품을 위한 카드핏을 기획하고 프로토타입으로 제작했습니다.</p>
-<div class="shtabs" role="tablist"><button role="tab" class="on" aria-selected="true" onclick="shTab(0)">자산핏 · 군적금 여정</button><button role="tab" aria-selected="false" onclick="shTab(1)">카드핏 · 카드 전환 여정</button></div>
-<div class="shpane">
+<section id="sh-roadmap"><p class="lbl">07 / FINANCE ROADMAP</p><h2>금융 로드맵:<br>다음 금융 선택이 신한에서 이루어지도록</h2>
+
 <div class="hl soft"><small>자산핏</small>복무 중 관심 상품을, 목돈 수령 후의 선택으로</div>
 <div class="flow">
 <div class="step"><div class="card"><small>입대 전</small><h3>예상 수령액 미리 보기 · 가입 알림</h3><p>군적금으로 전역 시 받을 금액을 원금·정부 매칭지원금·이자로 나눠 보여주고, 가입 조건과 알림으로 신청 시기를 놓치지 않게 합니다.</p></div><figure class="fig-img"><img src="slides/sh_48.webp" alt="입대 전 군적금 예상 수령액과 가입 알림 화면" loading="lazy"></figure></div>
 <div class="step"><div class="card"><small>복무 중</small><h3>MY 포트 연결 · 전역 후 가입할 적금</h3><p>지금까지 모은 금액과 예상 수령액을 함께 보여주고, 전역 후 가입 가능한 청년 적금을 복무 중에 미리 노출합니다. 알림을 켜두면 신청 기간이 열릴 때 알려줍니다.</p></div><figure class="fig-img"><img src="slides/sh_49.webp" alt="복무 중 MY 포트 연결과 전역 후 가입할 적금 화면" loading="lazy"></figure></div>
 <div class="step"><div class="card"><small>복무 중</small><h3>비슷한 20대의 선택 보여주기</h3><p>리서치에서 확인한 ‘또래 선택 정보’ 니즈를 반영해, 비슷한 금액대 20대가 많이 보유한 종목과 가입한 적금을 보여줍니다.</p></div><figure class="fig-img"><img src="slides/sh_50.webp" alt="주식 고수들이 담은 종목과 비슷한 20대가 가입한 적금 화면" loading="lazy"></figure></div>
 <div class="step"><div class="card"><small>전역 후</small><h3>수령 직후 바로 이어지는 선택</h3><p>군적금 수령액을 알려주고, 복무 중 살펴본 상품을 이율·신청 가능 여부·기간 기준으로 정렬해 바로 보여줍니다.</p></div><figure class="fig-img"><img src="slides/sh_51.webp" alt="전역 후 군적금 수령 안내와 알림 설정한 적금 추천 화면" loading="lazy"></figure></div>
-</div></div>
-<div class="shpane" hidden>
-<div class="hl soft"><small>카드핏</small>관성적으로 쓰던 카드를, 내 소비에 맞는 다음 신한 카드로</div>
-<div class="flow">
-<div class="step"><div class="card"><small>진입</small><h3>이탈 트리거 시점에 먼저 제안</h3><p>소비 금액이나 주요 소비 영역이 바뀌었을 때(최근 2개월과 직전 3개월 평균 비교), 카드 만료가 임박하거나 분실했을 때 앱 푸시와 홈 팝업으로 먼저 찾아갑니다.</p></div><figure class="fig-img"><img src="slides/sh_44.webp" alt="상시 추천, 변화 기반 추천, 카드 만료 및 분실 시 진입 화면" loading="lazy"></figure></div>
-<div class="step"><div class="card"><small>직접 탐색</small><h3>3단계 질문으로 카드 로드맵 만들기</h3><p>소비 영역, 카드 고를 때의 기준, 신용카드 계획을 차례로 물어 나에게 맞는 카드 로드맵을 직접 생성합니다.</p></div><figure class="fig-img"><img src="slides/sh_45.webp" alt="3단계 질문으로 원하는 조건을 직접 탐색하는 화면" loading="lazy"></figure></div>
-<div class="step"><div class="card"><small>추천받기</small><h3>실제 소비 데이터로 추천받기</h3><p>이용 내역을 분석해 카드 사용 성향을 한 문장으로 정리하고, 많이 쓴 업종과 금액을 근거로 맞춤 카드를 추천합니다.</p></div><figure class="fig-img"><img src="slides/sh_46.webp" alt="소비 데이터를 분석해 카드 사용 성향을 보여주는 화면" loading="lazy"></figure></div>
-<div class="step"><div class="card"><small>추천 결과</small><h3>왜 나에게 맞는지 보여주는 추천</h3><p>1년 사용 시 예상 혜택 금액으로 후보 카드를 비교하고, 소비 패턴이 비슷한 고객의 카드 이용·전환 과정을 함께 보여줍니다.</p></div><figure class="fig-img"><img src="slides/sh_47.webp" alt="예상 혜택 금액과 비슷한 고객의 카드 전환 과정을 보여주는 추천 결과 화면" loading="lazy"></figure></div>
-</div></div></section>
+</div></section>
 
-<section id="sh-proto"><p class="lbl">08 / PROTOTYPE</p><h2>Figma 프로토타입으로<br>SOL MILI를 직접 사용해 볼 수 있습니다.</h2>
-<div class="proto"><iframe src="https://embed.figma.com/proto/TP9YmeQXIogCyHBq2HEsdJ/26-2-%EC%8B%A0%ED%95%9C%EC%B9%B4%EB%93%9C?node-id=707-4037&amp;p=f&amp;scaling=contain&amp;content-scaling=responsive&amp;page-id=707%3A4036&amp;starting-point-node-id=707%3A4037&amp;embed-host=share" title="SOL MILI Figma 프로토타입" loading="lazy" allowfullscreen></iframe></div>
-<p class="protolink"><a href="https://www.figma.com/proto/TP9YmeQXIogCyHBq2HEsdJ/26-2-%EC%8B%A0%ED%95%9C%EC%B9%B4%EB%93%9C?node-id=707-4037&amp;p=f&amp;scaling=contain&amp;content-scaling=responsive&amp;page-id=707%3A4036&amp;starting-point-node-id=707%3A4037" target="_blank" rel="noopener">Figma에서 크게 보기</a></p></section>
+<section id="sh-proto"><p class="lbl">08 / PROTOTYPE</p><p class="protolink"><a href="https://www.figma.com/proto/TP9YmeQXIogCyHBq2HEsdJ/26-2-%EC%8B%A0%ED%95%9C%EC%B9%B4%EB%93%9C?node-id=707-4037&amp;p=f&amp;scaling=contain&amp;content-scaling=responsive&amp;page-id=707%3A4036&amp;starting-point-node-id=707%3A4037" target="_blank" rel="noopener">SOL MILI 프로토타입 링크</a></p></section>
 `};
 function renderP(i){const p=P[i];const $=id=>document.getElementById(id);
  $('dC').textContent=p.co;$('dT').textContent=p.t;$('dO').textContent=p.one;$('dI').src=p.img;$('dI').alt=p.t+' 표지';
