@@ -423,7 +423,7 @@ const STORY={palette:`
 <div class="card"><h3>이동 중 · 실행의 불확실성</h3><p>낯선 환승 지점에서 올바른 동선을 찾고, 지연이나 탑승 실패가 발생하면 대안을 다시 결정해야 합니다.</p></div>
 </div></section>
 
-<section id="k-llm"><p class="lbl">04 / DEFINING THE LLM ROLE</p><h2>지도 앱의 강점은 연결하고,<br>LLM은 복합 조건의 해석과 판단을 돕도록 했습니다.</h2>
+<section id="k-llm"><p class="lbl">04 / DEFINING THE LLM ROLE</p><h2>사용자가 지도앱과 LLM을 활용하는 상황을 파악해<br>LLM의 역할을 도출했습니다.</h2>
 <p class="lead">리서치에서는 LLM에 대한 기대와 함께 실시간성·정확도·시각 정보 부족에 대한 우려가 나타났습니다. 이를 바탕으로 지도와 예매 기능을 활용하면서, LLM이 비교·설명·개인화를 지원하는 역할을 설정했습니다.</p>
 <div class="g2">
 <div class="card"><small>기존 채널에 기대하는 역할</small><h3>정확한 위치와 실시간 정보</h3><p>배차 시간, 환승 거점, 지도와 시각 정보는 기존 지도·교통 서비스에 대한 신뢰가 높았습니다.</p></div>
@@ -431,8 +431,7 @@ const STORY={palette:`
 </div>
 <div class="hl"><small>서비스 방향</small>정보 탐색에서 멈추지 않고,<br>사용자가 이해하고 다음 행동을 선택할 수 있도록 지원</div></section>
 
-<section id="k-service"><p class="lbl">05 / MISSION 2 — SERVICE DESIGN</p><h2>‘공항가자’<br>계획부터 환승까지 이어지는 맞춤형 이동 어시스턴트</h2>
-<figure class="fig-img"><img src="slides/kakao_47.webp" alt="공항가자 서비스 컨셉: 리스크 평가 LLM, 통합 예매 서비스, 길안내 도우미 LLM" loading="lazy"></figure>
+<section id="k-service"><p class="lbl">05 / MISSION 2 — SERVICE DESIGN</p><h2>‘공항가자’<br>비수도권 2030의 공항 이동 전부터 이동 중 여정을 통합 관리하고 안내하는 개인 맞춤형 어시스턴트</h2>
 <table class="ctab"><thead><tr><th style="width:11em">사용자 문제</th><th style="width:9em">핵심 기능</th><th>기획한 이용 경험</th></tr></thead><tbody>
 <tr><td><b>내 조건에서 어떤 경로가 적합한지 판단하기 어려움</b></td><td><b>리스크 평가 LLM</b></td><td>항공 일정과 여정 조건을 반영해 경로별 비용·위험 요인을 비교하고 자연어로 추가 질문</td></tr>
 <tr><td><b>수단별 예매 채널이 분산됨</b></td><td><b>통합 예매 연결</b></td><td>선택한 경로에서 카카오 T 예매 페이지로 이어져 탐색과 실행 사이의 부담 완화</td></tr>
@@ -444,7 +443,7 @@ const STORY={palette:`
 <div class="step"><div class="card"><small>이동</small><h3>사전 안내 → 환승 → 대안</h3><p>주요 거점 도착 전 안내를 받고, 필요할 때 동선 이미지와 대체 경로를 확인합니다.</p></div><figure class="fig-img"><img src="slides/kakao_67.webp" alt="주요 거점 도착 전 푸시 알림과 이동 수단 지연 시 대안 제시 화면" loading="lazy"></figure></div>
 </div></section>
 
-<section id="k-outcome"><p class="lbl">06 / USER FEEDBACK &amp; OUTCOME</p><h2>프로토타입으로 이용 흐름을 확인하고,<br>안내 정보의 유지 조건까지 점검했습니다.</h2>
+<section id="k-outcome"><p class="lbl">06 / USER FEEDBACK &amp; OUTCOME</p><h2>UT를 통해 사용자 반응을 확인했습니다.</h2>
 <p class="lead">5년 이상 비수도권 거주 경험이 있는 20대 학회원 3명을 대상으로 기능 탐색 편의성과 인터페이스의 직관성을 확인했습니다.</p>
 <div class="g2 fb">
 <div><h3>긍정적으로 평가한 점</h3><ul>
@@ -452,8 +451,7 @@ const STORY={palette:`
 <li><b>전체 여정과 비용을 함께 비교할 수 있음</b><span>사용자 테스트 피드백 요약</span></li>
 <li><b>예상치 못한 지연 상황에서 대안을 찾는 데 유용함</b><span>사용자 테스트 피드백 요약</span></li></ul></div>
 <div><h3>추가로 확인한 과제</h3><ul>
-<li><b>안내 사진을 최신 상태로 유지할 필요</b><span>사용자 테스트 피드백 요약</span></li>
-<li class="note">NDA 준수로 학회원 대상의 소규모 테스트를 진행했습니다. 실제 이동 환경에서의 효과나 전체 타깃의 반응으로 일반화하기에는 한계가 있습니다.</li></ul></div>
+<li><b>안내 사진을 최신 상태로 유지할 필요</b><span>사용자 테스트 피드백 요약</span></li></ul></div>
 </div></section>`};
 function renderP(i){const p=P[i];const $=id=>document.getElementById(id);
  $('dC').textContent=p.co;$('dT').textContent=p.t;$('dO').textContent=p.one;$('dI').src=p.img;$('dI').alt=p.t+' 표지';
